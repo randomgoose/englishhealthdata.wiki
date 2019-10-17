@@ -15,11 +15,11 @@ The topography code describes the site of origin of the neoplasms and in this fi
 - **M_BEST**: M stage flagged by the registry as the ‘best’ M stage.
 - **STAGE_BEST**: 
 Best ‘registry’ stage at diagnosis of the tumour. Stage best is the combination of registration and hospital PAS data put through an algorithm. Stage best is the combination of registration and hospital PAS data put through an algorithm. Please note the completeness of stage_best measured here includes values indicating that the tumour did not have a staging system or that there is currently insufficient information recorded. Therefore, this should not be considered a measure of how many tumours have a known stage.
-- STAGE_BEST_SYSTEM
-- GRADE
-- AGE
-- SEX
-- CREG_CODE
+- **STAGE_BEST_SYSTEM**: System used to record best registry stage at diagnosis.
+- **GRADE**: Grade of tumour.
+- **AGE**: Age at date of diagnosis.
+- **SEX**: Sex at date of diagnosis.
+- **CREG_CODE**: Cancer registry catchment area code the patient was resident in when the tumour was diagnosed.
 - LINKNUMBER
 - SCREENINGSTATUSFULL_CODE
 - ER_STATUS
