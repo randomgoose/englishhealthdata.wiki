@@ -11,9 +11,10 @@ The topography code describes the site of origin of the neoplasms and in this fi
 - **MORPH_ICD10_O2**: Morphology of the cancer, in the ICD-10-O2 system.
 - **BEHAVIOUR_ICD10_O2**: Behaviour of the cancer, in the ICD-10-O2 system.
 - **T_BEST**: T stage flagged by the registry as the ‘best’ T stage.
-- N_BEST
-- M_BEST
-- STAGE_BEST
+- **N_BEST**: N stage flagged by the registry as the ‘best’ M stage.
+- **M_BEST**: M stage flagged by the registry as the ‘best’ M stage.
+- **STAGE_BEST**: 
+Best ‘registry’ stage at diagnosis of the tumour. Stage best is the combination of registration and hospital PAS data put through an algorithm. Stage best is the combination of registration and hospital PAS data put through an algorithm. Please note the completeness of stage_best measured here includes values indicating that the tumour did not have a staging system or that there is currently insufficient information recorded. Therefore, this should not be considered a measure of how many tumours have a known stage.
 - STAGE_BEST_SYSTEM
 - GRADE
 - AGE
