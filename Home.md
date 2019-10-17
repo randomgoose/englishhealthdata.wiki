@@ -1,5 +1,3 @@
-
-
 ## sim_av_tumour
 - **CANCERID**: Unique tumour ID in ENCORE. A patient can have more than one type of tumour hence the number of tumours is greater than the number of patients.
 - **PATIENTID**: Unique patient ID in ENCORE<sup>1</sup>.
@@ -21,20 +19,20 @@ Best ‘registry’ stage at diagnosis of the tumour. Stage best is the combinat
 - **SEX**: Sex at date of diagnosis.
 - **CREG_CODE**: Cancer registry catchment area code the patient was resident in when the tumour was diagnosed.
 - LINKNUMBER
-- SCREENINGSTATUSFULL_CODE
-- ER_STATUS
-- ER_SCORE
-- PR_STATUS
-- PR_SCORE
-- HER2_STATUS
+- **SCREENINGSTATUSFULL_CODE**: More detailed screening status of the tumour.
+- **ER_STATUS**: Oestrogen receptor status of the tumour.
+- **ER_SCORE**: Oestrogen receptor score of the tumour.
+- **PR_STATUS**: Progesterone receptor status of the tumour.
+- **PR_SCORE**: Progesterone receptor score of the tumour.
+- **HER2_STATUS**: HER2 status of the tumour.
 - CANCERCAREPLANINTENT
 - PERFORMANCESTATUS
 - CNS
 - ACE27
-- GLEASON_PRIMARY
-- GLEASON_SECONDARY
-- GLEASON_TERTIARY
-- GLEASON_COMBINED
+- **GLEASON_PRIMARY**: The grade that comprises most of the tumour volume is called the “primary pattern”.
+- **GLEASON_SECONDARY**: If additional grades are present, what is the highest grade (biopsy) or the second most extensive grade (TURP and radicals). If no additional grades are present, primary and secondary grades are the same.
+- **GLEASON_TERTIARY**: Is there a different third grade in addition to the primary and secondary grades and what is its value?
+- **GLEASON_COMBINED**: Combined Gleason primary and secondary scores.
 - DATE_FIRST_SURGERY
 - LATERALITY
 - QUINTILE_2015
